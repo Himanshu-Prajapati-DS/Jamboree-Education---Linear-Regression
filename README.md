@@ -1,0 +1,3 @@
+This repository contains an end-to-end data analysis and predictive modeling project on graduate admissions. Using Python and Multiple Linear Regression, the project explores how factors such as GRE score, TOEFL score, CGPA, university rating, SOP, LOR, and research experience influence admission chances. The workflow includes data preprocessing, EDA, regression assumption testing, model evaluation, and business recommendations, making it a comprehensive example of a real-world regression analysis project.
+
+Skills Demonstrated: Data Analysis, Exploratory Data Analysis (EDA), Statistical Analysis, Multiple Linear Regression, Regression Diagnostics, Model Evaluation, Data Visualization, Business Insights, Python, Scikit-learn, Statsmodels.
